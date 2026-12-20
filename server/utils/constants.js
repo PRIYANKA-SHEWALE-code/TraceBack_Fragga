@@ -1,0 +1,35 @@
+// Single source of truth for every enum used by models, validators and the UI.
+module.exports = {
+  ROLES: ['Admin', 'Member'],
+  CATEGORIES: ['Application Crash', 'API Failure', 'Database Error', 'Performance', 'Security', 'Network', 'Other'],
+  SEVERITIES: ['Low', 'Medium', 'High', 'Critical'],
+  PRIORITIES: ['Low', 'Medium', 'High', 'Critical'],
+  ENVIRONMENTS: ['Development', 'Staging', 'Production'],
+  STATUSES: ['Draft', 'Investigating', 'Root Cause Identified', 'Resolved', 'Closed'],
+  EVIDENCE_TYPES: ['Log', 'Screenshot URL', 'Observation', 'API Response', 'Error Message'],
+  HYPOTHESIS_STATUSES: ['Proposed', 'Under Investigation', 'Confirmed', 'Rejected'],
+  VERIFICATION_OUTCOMES: ['Passed', 'Partial', 'Failed'],
+  // Lifecycle: Draft -> Investigating -> Root Cause Identified -> Resolved -> Closed
+  TRANSITIONS: {
+    Draft: ['Investigating'],
+    Investigating: ['Root Cause Identified'],
+    'Root Cause Identified': ['Resolved'],
+    Resolved: ['Closed'],
+    Closed: [],
+  },
+  ACTIVITY_ACTIONS: [
+    'Investigation created',
+    'Investigation updated',
+    'Status changed',
+    'Evidence added',
+    'Evidence updated',
+    'Evidence removed',
+    'Hypothesis created',
+    'Hypothesis updated',
+    'Hypothesis status changed',
+    'Hypothesis removed',
+    'Root cause confirmed',
+    'Resolution recorded',
+    'Investigation closed',
+  ],
+};
