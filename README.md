@@ -182,3 +182,17 @@ Add your own after running the app, e.g. `docs/login.png`, `docs/dashboard.png`,
 ## Future improvements
 
 Google sign-in, httpOnly cookie auth with refresh tokens, file/screenshot uploads to object storage, a relationship graph of evidence ↔ hypotheses (React Flow), email notifications, comments on evidence, export to PDF, React component tests, CI pipeline.
+
+## AI Development Experience – Code0
+
+Code0 was used throughout development to assist with
+architecture analysis, API review, code quality assessment,
+security review and testing preparation.
+
+The tool helped identify potential improvements while
+allowing me to independently inspect and understand
+the existing implementation.
+
+For detailed documentation:
+
+[View Code0 Development Activity Report](./CODE0_DEVELOPMENT_REPORT.md)
